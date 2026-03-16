@@ -1,6 +1,7 @@
 Gaussian linear:
     - 300 permutations: 7h34min26s
     - 600 permutations: 14h26min46s
+    - IS-PF 100 repetitions: 5h29min39s
 
 
 Fire spread:
