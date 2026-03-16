@@ -1,0 +1,8 @@
+Gaussian linear:
+    - 300 permutations: 7h34min26s
+    - 600 permutations: 14h26min46s
+
+
+Fire spread:
+    - 300 permutations: 5h14min41s
+    - 600 permutations: 10h24min13s
