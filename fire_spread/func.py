@@ -713,7 +713,9 @@ def rosa_shapley_effects_gd(
                 if j == dim - 1:
                     mean_out = estimated_var
                 else:
-                    P_pi_j = np.array(perm[: int(np.argwhere(perm == perm[j])) + 1])
+                    P_pi_j = np.array(
+                        perm[: int(np.argwhere(perm == perm[j]).flatten().item()) + 1]
+                    )
 
                     mean_out = get_closed_sobol(P_pi_j)
 
